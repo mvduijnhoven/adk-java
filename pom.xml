@@ -30,6 +30,7 @@
     <module>maven_plugin</module>
     <module>contrib/langchain4j</module>
     <module>tutorials/city-time-weather</module>
+    <module>google-adk-quarkus-dev</module>
   </modules>
 
   <properties>
