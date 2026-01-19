@@ -26,6 +26,12 @@ out/
 # VS Code files
 .vscode/settings.json
 
+# Eclipse files
+.settings/
+.classpath
+.project
+.factorypath
+
 # OS-specific junk
 .DS_Store
 Thumbs.db
